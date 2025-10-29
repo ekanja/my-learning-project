@@ -1,6 +1,8 @@
 #include "sdt.h"
+#include <iostream>
 
 int main() {
-    // Пока ничего нет
-    return 0;
+    int a, b;
+    std::cout << "Enter two numbers: ";
+    std::cin >> a >> b;
 }
